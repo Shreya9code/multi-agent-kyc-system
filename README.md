@@ -1,5 +1,3 @@
-Here’s a **clean, MAANG-level GitHub README** you can directly paste. I’ve structured it so it looks like a serious AI systems project, not a student demo.
-
 ---
 
 # 📌 AI-Powered Multi-Agent KYC Verification System
